@@ -37,6 +37,13 @@ namespace GenericCollections
             {
                 Console.WriteLine(var);
             }
+
+            country.Reverse();
+            Console.WriteLine("Total no. of countires");
+            foreach (string var in country)
+            {
+                Console.WriteLine(var);
+            }
         }
     }
 }
